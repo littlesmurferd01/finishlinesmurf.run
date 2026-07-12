@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finish Line - Pricing & Entry</title>
+    <style>
+      * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', 'Arial', sans-serif;         
+	}
+
+	
+	header{
+    background:#2A82FE;
+    border-bottom:6px solid #1A1A1A;
+    padding:1.5rem 2rem;
+
+     position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.header-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    max-width:1200px;
+    margin:0 auto;
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-img{
+    width:95px;
+    height:auto;
+}
+
+.brand-title h1{
+    font-size:2.2rem;
+    color:white;
+    text-shadow:3px 3px 0 #1A1A1A;
+}
+
+.brand-title p{
+    color:#FFD43F;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:12px;
+    align-items:center;
+    background:white;
+    padding:8px 12px;
+    border-radius:40px;
+    border:4px solid #1A1A1A;
+    box-shadow:4px 4px 0 #1A1A1A;
+}
+
+nav a{
+    color:#1A1A1A;
+    text-decoration:none;
+    font-weight:bold;
+    padding:8px 16px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+nav a:hover,
+nav a.active{
+    background:#2A82FE;
+    color:white;
+}
+
+@media (max-width:768px){
+
+    .header-container{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .logo-area{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+}
+
+        body {
+            background-color:#E1EFFF; 
+            background-image: radial-gradient(#64b5f6 20%, transparent 20%);
+            background-size: 24px 24px; 
+            margin:0;
+	    padding-bottome:1rem;
+        }
+	.page-wrapper{
+    	   display:flex;
+  	   justify-content:center;
+  	   padding:40px 20px;
+	}
+       
+        .main-card {
+	    position:relative;
+	    
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 1000px;
+            border: 4px solid #000000;
+            border-radius: 24px;
+            padding: 40px 30px;
+            box-shadow: 0px 8px 0px #000000; 
+            text-align: center;
+        }
+
+	.back-btn{
+   	     position:absolute;
+ 	     top:20px;
+	     left:20px;
+ 	     width:50px;
+ 	     height:50px;
+ 	     background:#58D3CF;
+ 	     color:white;
+
+   	     border:4px solid black;
+  	     border-radius:50%;
+
+	    display:flex;
+	    justify-content:center;
+	    align-items:center;
+
+ 	    text-decoration:none;
+ 	    font-size:28px;
+	    font-weight:bold;
+	
+	    box-shadow:0 5px 0 black;
+	    transition:.2s;
+	}
+
+	.back-btn:hover{
+	    transform:translateY(-3px);
+	    box-shadow:0 8px 0 black;
+	}
+
+      .title-section{
+  	   display:flex;
+           justify-content:center;
+  	   align-items:center;
+ 	   margin-bottom:30px;
+	   gap:20px;
+       }
+
+      .title-content{
+          text-align:center;
+       }
+
+      .title-smurf{
+          width:110px;
+          height:auto;
+	}
+
+      .left-smurf{
+          animation:leftBounce 2s ease-in-out infinite;
+      }
+
+      .right-smurf{
+   	 animation:rightBounce 2s ease-in-out infinite;
+    	 animation-delay:1s;
+      }
+
+@keyframes leftBounce{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+}
+
+@keyframes rightBounce{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+}
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: #333333;
+            font-weight: bold;
+            margin-bottom: 35px;
+        }
+
+        .big-image-box{
+   	    position: relative;
+	    width:100%;
+ 	    height:750px;
+     	    background:#FFF8BF;
+    	    border:4px solid #000;
+    	    border-radius:20px;
+   	    box-shadow:0 6px 0 #000;
+   	    overflow:hidden;
+   	    margin-bottom:35px;
+	}
+
+	.route-container{
+    	    width:95%;
+    	    margin:20px auto;
+	    text-align:center;
+	}
+
+	.route-image{
+   	    position:absolute;
+  	    top:15px;
+	    left:50%;
+	    transform:translateX(-50%);
+ 	    width:95%;
+	    height:auto;
+	    border:6px solid #00008B;
+  	    border-radius:15px;
+        }
+
+	.smurf-group{
+    	    position:absolute;
+   	    width:450px;       
+	    left:50%;
+	    bottom:15px;         
+	    transform:translateX(-50%);
+	    z-index:20;
+  	  animation:cheer 2s ease-in-out infinite;
+	}
+	    @keyframes cheer{
+
+   	 0%,100%{
+        transform:translateX(-50%) translateY(0);
+  	  }
+
+   	 50%{
+        transform:translateX(-50%) translateY(-8px);
+   	 }
+
+	}
+   	     
+        .image-placeholder-text {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #555;
+            background: rgba(255, 255, 255, 0.8);
+            padding: 10px 20px;
+            border: 2px solid #000;
+            border-radius: 10px;
+        }
+
+	.bottom-controls{
+	    margin-top:25px;
+	    display:flex;
+	    justify-content:space-between;
+ 	    align-items:center;
+	}
+
+	.quantity-box{
+	    display:flex;
+            align-items:center;
+            gap:12px;
+            background:#ffffff;
+            border:4px solid #000;
+    	    border-radius:18px;
+     	    padding:8px 18px;
+   	    box-shadow:0px 5px 0px #000;
+	}
+
+	.qty-btn{
+   	    width:40px;
+   	    height:40px;
+   	    border:none;
+            border-radius:50%;
+   	    background:#58D3CF;     
+       	    color:white;
+    	    font-size:24px;
+    	    font-weight:bold;	    
+	    text-shadow:2px 2px 0 rgba(0,0,0,0.2);
+	    letter-spacing:1px;
+   	    cursor:pointer;
+   	    transition:.2s;
+	}
+
+ 	.qty-btn:hover{
+   	     transform:scale(1.1);
+	}
+
+	.qty-number{
+  	   font-size:24px;
+   	   font-weight:bold;
+   	   width:30px;
+   	   text-align:center;
+	}
+
+	.checkout-btn{
+    	    background:#58D3CF;
+    	    color:white;
+    	    font-size:22px;
+    	    font-weight:bold;
+	    text-shadow:2px 2px 0 rgba(0,0,0,0.2);
+	    letter-spacing:1px;
+   	    border:4px solid #000;
+   	    border-radius:18px;
+   	    padding:15px 35px;
+   	    box-shadow:0px 6px 0px #000;
+    	    cursor:pointer;
+    	    transition:.25s;
+	}
+
+	.checkout-btn:hover{
+   	    transform:translateY(-4px);
+   	    box-shadow:0px 10px 0px #000;
+	}
+
+	.checkout-btn:active{
+    	    transform:translateY(2px);
+    	    box-shadow:0px 3px 0px #000;
+	}
+  
+	.payment-box{
+
+    	    margin-top:30px;
+   	    text-align:center;
+	}
+
+	.payment-box h3{
+
+ 	    margin-bottom:15px;
+	}
+
+	.payment-icons{
+
+ 	   display:flex;
+ 	   justify-content:center;
+ 	   flex-wrap:wrap;
+ 	   gap:15px;
+	}
+
+	.payment-icons span{
+
+  	  background:#58D3CF;
+  	  color:white;
+   	  padding:10px 20px;
+   	  border-radius:20px;
+   	  border:3px solid black;
+   	  font-weight:bold;
+   	  box-shadow:0px 4px 0px black;
+	}
+	.info-box{
+    	    margin-top:25px;
+    	    margin-bottom:25px;
+   	    background:#ffffff;
+    	    border:4px solid #000;
+	    outline: 5px solid #58D3CF;
+	    outline-offset: 4px;
+    	    border-radius: 20px;
+   	    padding:20px 30px;
+   	    box-shadow:
+		0 0 0 5px #58D3CF,
+		0px 6px 0px #000;	
+   	    text-align: left;
+	    transition: 0.25s;
+	    
+	}
+
+	.size-note{
+
+    	    margin-top:20px;
+   	    text-align:center;
+  	    font-size:16px;
+ 	    font-weight:bold;
+ 	    color:#666;
+	}
+	.info-box:hover{
+	    transform: translateY(-3px);
+	}
+	.info-box h2{
+  	    font-size:28px;
+  	    color:#1E88E5;
+  	    margin-bottom:18px;
+ 	   -webkit-text-stroke:1px #000;
+	    padding-bottom:10px;
+	    border-bottom:3px solid #58D3CF;
+	}
+
+	.info-box ul{
+ 	    list-style:none;
+ 	    padding:0;
+	    margin:0;
+	}
+
+	.info-box li{
+ 	   font-size:20px;
+ 	   font-weight:bold;
+  	   color:#333;
+  	   margin-bottom:15px;
+  	   display:flex;
+  	   align-items:center;
+  	   gap:12px;
+	}
+
+	.size-chart-box{
+
+   	 margin-top:35px;
+   	 margin-bottom:35px;
+   	 background:#ffffff;
+   	 border:4px solid #000;
+  	outline:5px solid #58D3CF;
+        outline-offset:4px;
+        border-radius:20px;
+        padding:25px;
+        box-shadow:
+        0 0 0 5px #58D3CF,
+        0px 6px 0px #000;
+	}
+
+	.size-chart-box h2{
+          color:#1E88E5;
+   	  font-size:28px;
+          margin-bottom:25px;
+         -webkit-text-stroke:1px black;
+          border-bottom:3px solid #58D3CF;
+          padding-bottom:10px;
+	}
+
+	.size-title{
+    	  display:flex;
+   	  align-items:center;
+  	  justify-content:center;   
+ 	  gap:10px;
+
+    	margin-bottom:15px;
+
+   	 font-size:24px;
+   	 color:#333;
+	}
+
+	.size-icon{
+   	   width:55px;
+   	   height:auto;
+   	   vertical-align:middle;
+   	   background:none;
+	}
+
+	.size-section{
+          margin-bottom:35px;
+	}
+
+	.size-section:last-child{
+    	  margin-bottom:0;
+	}
+
+	.size-section h3{
+  	  margin-bottom:15px;
+  	  font-size:22px;
+  	  color:#333;
+	}
+
+	.size-image{
+   	 width:100%;
+   	 border:6px solid #00008B;
+   	 border-radius:15px;
+   	 box-shadow:0 6px 15px rgba(0,0,0,.25);
+   	 transition:.3s;
+	}
+
+	.size-image:hover{
+   	 transform:scale(1.02);
+	}
+
+	.price{
+	   display: inline-block;
+	   background: #58D3CF;
+	   color: white;
+	   font-size: 30px;
+	   font-weight: bold;  
+	   padding: 10px 30px;
+	   border: 4px solid black;
+	   border-radius: 30px;
+	   box-shadow: 0px 5px 0px black;
+	   margin-bottom: 20px;
+	}
+	.event-info{
+
+   	   margin-top:20px;
+    	   font-size:20px;
+   	   font-weight:bold;
+  	   line-height:40px;
+
+	}
+
+footer { text-align:center; margin-top: 1rem; font-weight:bold;}
+
+	.footer-container {
+ 		background-color: #0d6efd; 
+  		color: #FFFFFF;
+  		font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif; 
+ 		padding: 20px 40px 10px 40px; 
+	}
+
+	.footer-content {
+  		display: grid;
+  		grid-template-columns: 1.2fr 1fr 1fr 1fr;
+  		gap: 20px;
+		max-width: 1200px;
+  		margin: 0 auto;
+  		align-items: start;
+	}
+
+	.footer-col h3 {
+  		font-size: 16px;
+  		margin-bottom: 10px;
+	  	border-bottom: 1px dashed rgba(255, 255, 255, 0.4);
+	  	padding-bottom: 5px;
+	}
+
+	.footer-col p, .branch p {
+  		font-size: 14px;
+  		line-height: 1.4;
+  		margin: 0 0 8px 0;
+  		opacity: 0.9;
+	}
+
+	.brand-col {
+  		text-align: center;
+	}
+
+	.footer-logo {
+	  	max-height: 120px; 
+  		width: auto;
+  		margin-bottom: -20px;
+	}
+
+	.brand-col h2 {
+  		font-size: 18px;
+  		margin: 5px 0;
+		color: white;
+	}
+
+	.tagline {
+  		font-size: 13px !important;
+  		color: #ffe600; 
+	}
+
+	.branch h4 {
+  		font-size: 13px;
+  		margin: 5px 0 2px 0;
+  		color: #ffe600;
+	}
+
+	.social-icons {
+  		display: flex;
+    		gap: 8px;
+    		margin-bottom: 5px;
+    		justify-content: center;
+	}
+
+	.icon-btn {
+  		background: white;
+  		padding: 6px;
+  		border-radius: 6px;
+  		text-decoration: none;
+  		font-size: 14px;
+  		display: inline-flex;
+  		align-items: center;
+  		justify-content: center;		
+  		width: 24px;
+  		height: 24px;
+	}
+
+	.handle {
+  		font-size: 13px !important;
+  		margin-bottom: 12px !important;
+	}
+
+	.business-hours h3 {
+  		margin-top: 10px;
+  		font-size: 14px;
+	}
+
+	.footer-bottom {
+  		text-align: center;
+  		border-top: 1px solid rgba(255, 255, 255, 0.2);
+  		margin-top: 15px;
+  		padding-top: 10px;
+  		font-size: 14px;
+		font-weight:bold;
+	}
+    </style>
+</head>
+<body>
+   
+<header>
+
+    <div class="header-container">
+
+        <div class="logo-area">
+
+            <img src="logo2.jpeg" class="logo-img" alt="Finish Line Logo">
+
+            <div class="brand-title">
+                <h1>FinishLine Smurf Fun Run</h1>
+                <p>Challenge Yourself, Conquer the Distance!</p>
+            </div>
+
+        </div>
+
+        <nav>
+
+            <ul>
+                <li><a href="new new new homepage.html">🏠 Start</a></li>
+                <li><a href="FLESTMAP.html">🗺️ Map</a></li>
+                <li><a href="ayam.html" class="active">💸 Tickets</a></li>
+                <li><a href="smurf tips 5.html">📺 Smurf Tips</a></li>
+            </ul>
+
+        </nav>
+
+    </div>
+
+</header>
+
+   <div class="page-wrapper">
+   <div class="main-card">
+
+<a href="ayam.html" class="back-btn">
+    ⬅
+</a>
+
+    <div class="title-section">
+
+    <img src="3kmz.png" class="title-smurf left-smurf" alt="Throw Smurf">
+
+    <div class="title-content">
+
+        <h1 class="title">Standard Smurf ⭐</h1>
+
+        <p class="subtitle">
+            Pick the track length that fits your training goals!
+        </p>
+
+    </div>
+
+    <img src="3kmzz.png" class="title-smurf right-smurf" alt="Catch Smurf">
+	
+
+
+</div>
+    
+
+     <div class="big-image-box">
+            <img src="10km.png" class="route-image">
+            <img src="minah.png" class="smurf-group" alt="Smurf Family">
+	</div>
+
+	<div class="info-box">
+
+    	<h2>⭐ Standard Smurf Fun Run</h2>
+	
+	<p class="price">
+	RM <span id="price">55</span>.00
+	</p>
+
+    	<ul>
+           <li>👕 Official Smurf Fun Run Jersey</li>
+    	   <li>🏅 Official Smurf Fun Run 10KM Medal</li>
+	   <li>🎟️ 10KM Race Bib (Without Timing Chip)</li>
+ 	   <li>🩵 Official Smurf Fun Run Microfiber Towel (30cm × 90cm)</li>
+ 	   <li>💧 Official Smurf Fun Run Water Bottle (600ml)</li>
+    	</ul>
+
+</div>
+
+     <div class="size-chart-box">
+     <h2>📏 Jersey Size Chart</h2>
+     <div class="size-section">
+     <h3 class="size-title">
+     <img src="jap.png" class="size-icon" >
+      Kids Size
+</h3>
+        <img src="tecit.png" class="size-image" alt="Kids Size Chart">
+    </div>
+    <div class="size-section">
+    <h3 class="size-title">
+    <img src="otak.png" class="size-icon" alt="Adult">
+    Adult Size
+</h3>
+        <img src="tua.png" class="size-image" alt="Adult Size Chart">
+    </div>
+    
+	<p class="size-note">
+💡 Please refer to the size chart carefully before placing your order. Jersey size cannot be changed after registration.
+</p>
+
+</div>
+
+     <div class="bottom-controls">
+
+	<div class="quantity-box">
+	    <button type="button" class="qty-btn" id="minus-btn">-</button>
+	    <span class="qty-number" id="quantity">1</span>
+            <button type="button" class="qty-btn" id="plus-btn">+</button>
+       </div>
+
+       	 <button class="checkout-btn">
+      	   Check Out →
+      	  </button>
+
+	</div>
+
+	<div class="payment-box">
+	  <h3>🔒 Secure Payment</h3>
+	  <div class="payment-icons">
+	  <span>GrabPay</span>
+	  <span>ShopeePay</span>
+	  <span>Apple Pay</span>
+	  <span>Google Pay</span>
+	  <span>Visa</span>
+	</div>
+
+</div>
+<div class="event-info">
+
+    <p>📍 Venue :Dataran Merdeka, Kuala Lumpur</p>
+    <p>📅 Date :31 October 2026</p>
+    <p>🕗 Time :8:00 AM</p>
+
+</div>
+
+</div>
+
+</div>
+<footer class="footer-container">
+  <div class="footer-content">
+    
+    <div class="footer-col brand-col">
+      <img src="logo2.jpeg" alt="FinishLine Smurf Fun Run Logo" class="footer-logo">
+      <h2>FinishLine<br>Smurf Fun Run</h2>
+      <b><p class="tagline">Challenge Yourself, Conquer the Distance!</p></b>
+    </div>
+
+    <div class="footer-col">
+      <h3>🏢 Head Office</h3>
+      <p>CBD Perdana 3, Jalan Perdana 6/3000,<br>Cyberjaya, Selangor, Malaysia</p>
+      <div class="contact-info">
+        <p>✉️ hello@finishline.com</p>
+        <p>📞 +60 15-335 7864</p>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h3>📍 Branch Offices</h3>
+      <div class="branch">
+        <h4>PENANG (MALAYSIA)</h4>
+        <p>Level 13, 18-13D Gurney Tower, Persiaran Gurney, 10250 George Town</p>
+      </div>
+<br>
+      <div class="branch">
+        <h4>JAKARTA (INDONESIA)</h4>
+        <p>Equity Tower 35th Floor, Jl. Jend Sudirman Kav 52-53, Jakarta 12190</p>
+      </div>
+    </div>
+
+    <div class="footer-col socials-col">
+      <h3>👥 Follow Us</h3>
+      <div class="social-icons">
+	<img src="https://networksites.livenationinternational.com/networksites/violfxor/facebook-black-45-2x.png?format=webp&width=96&quality=75"
+         alt="Facebook" width="40" height="40">
+
+	<img src="https://networksites.livenationinternational.com/networksites/lnjmzund/instagram-black-45-2x.png?format=webp&width=96&quality=75"
+         alt="Instagram" width="40" height="40">
+
+	<img src="https://networksites.livenationinternational.com/networksites/ppeb3l5o/youtube-black-45-2x.png?format=webp&width=96&quality=75"
+         alt="YouTube" width="40" height="40">
+
+	<img src="https://networksites.livenationinternational.com/networksites/1p4b0yhv/x-black-45-2x.png?format=webp&width=96&quality=75"
+         alt="X" width="40" height="40">
+	</div>
+      <p class="handle">@finishlinesmurf.run</p>
+<br>
+      <div class="business-hours">
+        <h3>🕒 Business Hours</h3>
+        <p>Monday - Friday<br>9:00 AM - 6:00 PM</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>✨ &copy; 2026 FinishLine Smurf Fun Run. All Rights Reserved. ✨</p>
+  </div>
+</footer>
+
+<script>
+
+let quantity = 1;
+
+const pricePerItem = 55;
+const quantityText = document.getElementById("quantity");
+const priceText = document.getElementById("price");
+const plusBtn = document.getElementById("plus-btn");
+const minusBtn = document.getElementById("minus-btn");
+plusBtn.addEventListener("click",function(){
+    quantity++;
+    quantityText.textContent=quantity;
+    priceText.textContent=quantity*pricePerItem;
+});
+minusBtn.addEventListener("click",function(){
+    if(quantity>1){
+        quantity--;
+        quantityText.textContent=quantity;
+        priceText.textContent=quantity*pricePerItem;
+    }
+
+});
+
+</script>
+</body>
+</html>

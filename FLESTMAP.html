@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinishLine - Directions</title>
+    <style>
+
+        :root { 
+	--smurf-blue: #2A82FE; 
+	--smurf-light-blue: #70AFFF; 
+	--smurf-sky: #E1EFFF; 
+	--mushroom-white: #FFFFFF; 	
+	--ink-black: #1A1A1A; 
+	--accent-yellow: #FFD43F; 
+
+	}
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif;
+        }
+
+        body {
+            background-color: var(--smurf-sky);
+            background-image: radial-gradient(var(--smurf-light-blue) 15%, transparent 16%);
+            background-size: 30px 30px;
+            color: var(--ink-black);
+            padding-bottom: 1rem;
+        }
+
+        header {
+            background-color: var(--smurf-blue);
+            border-bottom: 6px solid var(--ink-black);
+            padding: 1.5rem 2rem;
+
+	    position: sticky;
+	    top: 0;
+	    z-index: 1000;
+        }
+
+        .header-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        @media (min-width: 768px) {
+            .header-container { flex-direction: row; justify-content: space-between; }
+        }
+
+        .logo-area { display: flex; align-items: center; gap: 15px; transform: rotate(-1deg); }
+
+        .logo-badge {
+            width: 90px;
+            height: 90px;
+            
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            
+	}
+
+	.logo-badge img {
+    	    width: 100%;
+    	    height: 100%;
+	    object-fit: contain;
+	}
+        
+
+        .brand-title h1 {
+            font-size: 2.2rem;
+            color: var(--mushroom-white);
+            text-shadow: 3px 3px 0px var(--ink-black);
+        }
+
+        .brand-title p {
+            font-size: 1rem;
+            color: var(--accent-yellow);
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 12px;
+            background: var(--mushroom-white);
+            padding: 8px;
+            border-radius: 30px;
+            border: 4px solid var(--ink-black);
+            box-shadow: 4px 4px 0px var(--ink-black);
+        }
+
+        nav a {
+            color: var(--ink-black);
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 16px;
+            border-radius: 20px;
+            transition: all 0.2s ease;
+        }
+
+        nav a:hover, nav a.active {
+            background-color: var(--smurf-blue);
+            color: var(--mushroom-white);
+        }
+
+        main { max-width: 1000px; margin: 2.5rem auto; padding: 0 1.5rem; }
+
+        .page-section { 
+		background-color: var(--mushroom-white); 
+		padding: 3rem 2rem; 
+		border-radius: 24px; 
+		border: 5px solid var(--ink-black); 
+		box-shadow: 8px 8px 0px var(--ink-black); 
+	}
+		
+       	 h2 { 
+		font-size: 2.5rem; 
+		color: var(--smurf-blue); 
+		text-shadow: 2px 2px 0px var(--ink-black); 
+		margin-bottom: 2rem; 
+		text-align: center; 
+	}
+
+	.btn {
+           	display: inline-block;
+            	background-color: var(--accent-yellow);
+            	color: var(--ink-black);
+            	padding: 1rem 2rem;
+            	border: 4px solid var(--ink-black);
+            	border-radius: 50px;
+            	font-size: 1.2rem;
+            	font-weight: bold;
+            	text-decoration: none;
+            	box-shadow: 4px 4px 0px var(--ink-black);
+            	cursor: pointer;
+	}
+
+	.btn:hover { transform: translateY(-3px); box-shadow: 6px 6px 0px var(--ink-black); }
+
+        .kids-grid{
+    		display: flex;
+    		flex-direction: column;
+    		gap: 10px;
+    		margin-top: 7rem;
+	}
+		
+	.kids-grid h3 {
+   		 grid-column: 1 / -1;      		 
+		 text-align: center;
+   		 margin-bottom: 10px;
+	}
+	
+
+        .fun-card { 
+		background: var(--smurf-sky); padding: 2.5rem; 
+		border-radius: 20px; 
+		border: 4px solid var(--ink-black); 
+		box-shadow: 5px 5px 0px var(--ink-black); 
+
+		}
+	
+	.fun-card{
+   	 	position: relative;       
+	 	background: #87CEFA;
+
+    	 	padding: 1.5rem;
+    	 	border-radius: 20px;
+
+    	 	border: 4px solid var(--ink-black);
+    	 	box-shadow: 5px 5px 0px var(--ink-black);
+
+   	 	overflow: visible;   
+
+		}
+
+	.info-row{
+    		display: flex;
+    		justify-content: space-between;
+    		align-items: flex-start;
+    		gap: 60px;
+    		margin-top: 40px;
+		}
+
+	.small-card{
+   		width: 320px;
+    		min-height: 220px;
+		}
+
+	.small-card{
+   		 width: 320px;
+   		 min-height: 220px;
+
+    		transition: all 0.35s ease;
+    		cursor: pointer;
+		}
+
+	.small-card:hover{
+    		animation: cardFloat 1.5s ease-in-out infinite;
+    		background: #BEEBFF;
+    		box-shadow: 10px 18px 0px var(--ink-black);
+		}
+
+	@keyframes cardFloat{
+    		0%{
+        	transform: translateY(0);
+    	}
+    		50%{
+        	transform: translateY(-10px);
+    	}
+   		 100%{
+        	transform: translateY(0);
+    	}
+	}
+
+	.middle-space{
+    		 width: 220px;
+    		 display: flex;
+   		 justify-content: center;
+   		 align-items: center;
+		 }
+
+	.mama-smurf{
+   		 width: 300px;
+    		 animation: mamaFloat 3s ease-in-out infinite;
+    		 transition: transform .3s ease;
+		}
+
+	@keyframes mamaFloat{
+    		0%{
+        	transform: translateY(0);
+    	}
+
+    		50%{
+        	transform: translateY(-15px);
+    	}
+
+    		100%{
+        	transform: translateY(0);
+    	}
+	}
+
+	.fun-list{
+   		 width: fit-content;
+    		 margin: 0 auto;
+    		 text-align: left;   
+   		 line-height: 1.8;
+    		 padding-left: 20px;
+		}
+
+	.fun-list li{
+    		margin-bottom: 8px;
+		}
+
+	.village-title{
+    		font-size: 1.3rem;
+    		color: #00008B;
+    		background: #FFD43F;
+    		display: block;
+
+		width:fit-content;
+		margin: 0 auto 20px;
+		text-align: center;
+
+    		padding: 6px 8px;
+    		border: 4px solid #1A1A1A;
+    		border-radius: 50px;
+    		text-shadow: 2px 2px 0 #fff;
+    		box-shadow: 4px 4px 0 #1A1A1A;		
+
+		}
+
+	.small-card h3{
+    		font-size: 2rem;            
+    		color: #00008B;              
+    		font-family: "Comic Sans MS", cursive;
+    		text-align: center;
+    		margin-bottom: 20px;
+    		text-shadow: 2px 2px 0 white;
+		}
+
+	.small-card p,
+	.small-card li{
+    		font-size: 1.2rem;                
+		color: #00008B;
+    		line-height: 1.7;
+		}
+
+	.peeking{
+    		position: absolute;
+    		width: 446px;
+    		top: -235px;      
+    		left: 50%;
+		transform: translateX(-50%);
+    		z-index: 20;
+
+    		animation: peekFloat 2.5s ease-in-out infinite;
+		}
+
+	.small-map {
+   		width:100%;
+   	 	height:230px;
+   	 	margin:30px 0;
+   	 	border:3px solid var(--ink-black);
+    	 	border-radius:20px;
+    	 	overflow:hidden;
+
+		}
+
+	.small-map iframe {
+    		width:100%;
+    		height:100%;
+    		border:none;
+
+		}
+
+	.map-btn{
+    		display: block;
+    		text-align: center;
+    		margin-top: 10px;
+    		background: var(--smurf-blue);
+    		color: white;
+    		text-decoration: none;
+    		padding: 12px;
+    		border-radius: 15px;
+    		border: 3px solid var(--ink-black);
+
+    		font-size: 1.5rem;
+    		font-weight: bold;
+    		cursor: pointer;
+
+    		transition: all 0.5s ease;
+
+		}
+
+	.map-btn:hover{
+    		animation: buttonFloat 1.5s ease-in-out infinite;
+    		background:#00008B;
+    		box-shadow:0 12px 20px rgba(42,130,254,.45);
+	}
+
+	@keyframes buttonFloat{
+  	 	 0%{
+        transform: translateY(0);
+    	}
+   		 50%{
+        transform: translateY(-8px);
+   	}
+   	 	100%{
+        transform: translateY(0);
+    	}
+	}
+
+        footer { text-align: center; margin-top: 1rem; font-weight: bold; }
+
+        /* Custom Page Element Placement Styles */
+        .map-wrapper {
+            position: relative;
+            background: #A3E635;
+            border: 4px solid var(--ink-black);
+            border-radius: 20px;
+            padding: 1.5rem; 
+	    max-width: 720px; 
+	    margin: 0 auto 1rem;
+            text-align: center;
+            box-shadow: 6px 6px 0px var(--ink-black);
+        }
+
+	.race-map {
+   	 	width: 100%;
+		height: 460px;            
+    	 	border-radius: 20px;      
+    	 	border: 4px solid #1A1A1A; 
+   	 	box-shadow: 0px 0px 0px var(--ink-black); 
+
+	}
+
+	.floating-smurf{
+   	 position: absolute;
+         width: 350px;
+   	 animation: float 3s ease-in-out infinite;
+
+	}
+
+	.map-wrapper{
+  	position: relative;
+    	z-index: 1;
+
+	}
+
+	.floating-smurf{
+  	 position: absolute;
+ 	 width: 350px;
+   	 z-index: 10;
+
+	}
+
+	.map-wrapper{
+   	 position: relative;
+   	 overflow: visible;
+
+	}
+
+
+	.left{
+   	 left: -330px;
+   	 top: 40px;
+	}
+
+	.right{
+   	 right: -320px;
+    	 top: 40px;
+	}
+
+	.page-section{
+   	 position: relative;
+   	 overflow: visible;
+
+	}
+	.page-section{
+    	position: relative;
+   	z-index: 1;
+
+	}
+
+	@keyframes float{
+   	 0%{
+        transform: translateY(0);
+    	}
+    	50%{
+        transform: translateY(-15px);
+    	}
+   	 100%{
+        transform: translateY(0);
+    	}
+	}
+
+        .map-icon { font-size: 3rem; animation: bounce 1.5s infinite alternate; display: inline-block; }
+        @keyframes bounce { 0% { transform: translateY(0); } 100% { transform: translateY(-12px); } }
+
+ 	.footer-container {
+ 		background-color: #0d6efd; 
+  		color: #FFFFFF;
+  		font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif; 
+ 		padding: 20px 40px 10px 40px; 
+	}
+
+	.footer-content {
+  		display: grid;
+  		grid-template-columns: 1.2fr 1fr 1fr 1fr;
+  		gap: 20px;
+		max-width: 1200px;
+  		margin: 0 auto;
+  		align-items: start;
+	}
+
+	.footer-col h3 {
+  		font-size: 16px;
+  		margin-bottom: 10px;
+	  	border-bottom: 1px dashed rgba(255, 255, 255, 0.4);
+	  	padding-bottom: 5px;
+	}
+
+	.footer-col p, .branch p {
+  		font-size: 13px;
+  		line-height: 1.4;
+  		margin: 0 0 8px 0;
+  		opacity: 0.9;
+	}
+
+	.brand-col {
+  		text-align: center;
+	}
+
+	.footer-logo {
+	  	max-height: 120px; 
+  		width: auto;
+  		margin-bottom: -20px;
+	}
+
+	.brand-col h2 {
+  		font-size: 18px;
+  		margin: 5px 0;
+		color: white;
+		text-shadow: 2px 2px 0 #000000;
+
+		
+	}
+
+	.tagline {
+  		font-size: 13px !important;
+  		color: #ffe600; 
+	}
+
+	.branch h4 {
+  		font-size: 13px;
+  		margin: 5px 0 2px 0;
+  		color: #ffe600;
+	}
+
+	.social-icons {
+  		display: flex;
+    		gap: 8px;
+    		margin-bottom: 5px;
+    		justify-content: center;
+	}
+
+	.icon-btn {
+  		background: white;
+  		padding: 6px;
+  		border-radius: 6px;
+  		text-decoration: none;
+  		font-size: 14px;
+  		display: inline-flex;
+  		align-items: center;
+  		justify-content: center;		
+  		width: 24px;
+  		height: 24px;
+	}
+
+	.handle {
+  		font-size: 13px !important;
+  		margin-bottom: 12px !important;
+	}
+
+	.business-hours h3 {
+  		margin-top: 10px;
+  		font-size: 14px;
+	}
+
+	.footer-bottom {
+  		text-align: center;
+  		border-top: 1px solid rgba(255, 255, 255, 0.2);
+  		margin-top: 15px;
+  		padding-top: 10px;
+  		font-size: 14px;
+	}
+  </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo-area">
+                <div class="logo-badge">
+		<img src="logo2.jpeg" alt="FinishLine Logo" width="30">
+		</div>
+                <div class="brand-title">
+			<h1>FinishLine Smurf Fun Run</h1>
+			<p>Challenge Yourself, Conquer the Distance!</p>
+		</div>
+           </div>
+           <nav>
+                <ul>
+                    <li><a href="new new new homepage.html">🏠 Start</a></li>
+                    <li><a href="FLESTMAP.html" class="active">🗺️ Map</a></li>
+                    <li><a href="ayam.html">💸 Tickets</a></li>
+                    <li><a href="smurf tips 5.html">📺 Smurf Tips</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-section">
+
+        <h2>The Secret Race Map 🗺️</h2>
+
+            <div class="map-wrapper">
+
+		<img src="lookforway.jpeg" class="floating-smurf left" alt="Smurf">
+		<img src="lookforway2.jpeg" class="floating-smurf right" alt="Smurf">
+
+		<img src="map.jpeg" alt="Race Map"class="race-map" width="700" height="500">
+
+		</div>
+	
+            <div class="kids-grid">
+                <div class="fun-card">
+	
+	<img src="peeking.jpeg" class="peeking" alt="Peeking">
+
+	<class="title-container">
+   	<h3 class="village-title">🌳 Way to Smurf Village! 🌳</h3>
+
+    <div class="small-map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d31870.14504619139!2d101.66820550983114!3d3.1557344964514913!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e0!4m5!1s0x31cc481780306ef3%3A0x90b1090dd1e3eaeb!2sLrt%20Station%20Titiwangsa%2C%2053000%20Kuala%20Lumpur%2C%20Wilayah%20Persekutuan%20Kuala%20Lumpur!3m2!1d3.1735078999999997!2d101.6953101!4m5!1s0x31cc4900415f4cbd%3A0x28b5d016199ed7e0!2sPlaza%20Dataran%20Merdeka%20Parking%2C%20KL1820%20Dataran%20Merdeka%2C%20Kuala%20Lumpur%20City%20Centre%2C%2050050%20Kuala%20Lumpur%2C%20Federal%20Territory%20of%20Kuala%20Lumpur!3m2!1d3.1498683!2d101.69345229999999!5e0!3m2!1sen!2smy!4v1782795563662!5m2!1sen!2smy" width="500" height="500" style="border:0;" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+    </div>
+
+	 <a class="map-btn"
+       href="https://maps.app.goo.gl/cGLVrKDKc2iDCiR18"
+       target="_blank">
+       🚗 Open Map Direction🚈
+    </a>
+
+	</div>
+
+                <div class="info-row">
+
+    <div class="fun-card small-card">
+        <h3>🏁 Follow The Blue Flag</h3>
+
+        <ul class="fun-list">
+            <li>Follow the blue and white flags along the pathway.</li>
+            <li>Friendly Smurf villagers will guide you.</li>
+            <li>Papa Smurf doesn't want guests getting lost!</li>
+        </ul>
+    </div>
+
+    <div class="middle-space">
+
+	<img src="mamasmurf.jpeg" class="mama-smurf" alt="Mama Smurf">
+
+    </div>
+
+    	<div class="fun-card small-card">
+        <h3>🥤Refreshmen</h3>
+	<ul class="fun-list">
+            <li>Each of the route have refreshment check point.</li>
+            <li>Will provide qucik snack and mineral water.</li>
+            <li>Keep yourself hidrate and more energize along the run!</li>
+        </ul>
+    </div>
+ 
+            </div>
+        </section>
+    </main>
+
+ 
+<footer class="footer-container">
+  <div class="footer-content">
+    
+    <div class="footer-col brand-col">
+      <img src="logo2.jpeg" alt="FinishLine Smurf Fun Run Logo" class="footer-logo">
+      <h2>FinishLine<br>Smurf Fun Run</h2>
+      <p class="tagline">Challenge Yourself, Conquer the Distance!</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>🏢 Head Office</h3>
+      <p>CBD Perdana 3, Jalan Perdana 6/3000,<br>Cyberjaya, Selangor, Malaysia</p>
+      <div class="contact-info">
+        <p>✉️ hello@finishline.com</p>
+        <p>📞 +60 12-345 6789</p>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h3>📍 Branch Offices</h3>
+      <div class="branch">
+        <h4>PENANG (MALAYSIA)</h4>
+        <p>Level 13, 18-13D Gurney Tower, Persiaran Gurney, 10250 George Town</p>
+      </div>
+<br>
+      <div class="branch">
+        <h4>JAKARTA (INDONESIA)</h4>
+        <p>Equity Tower 35th Floor, Jl. Jend Sudirman Kav 52-53, Jakarta 12190</p>
+      </div>
+    </div>
+
+    <div class="footer-col socials-col">
+      <h3>👥 Follow Us</h3>
+      <div class="social-icons">
+	<img src="https://networksites.livenationinternational.com/networksites/violfxor/facebook-black-45-2x.png?format=webp&width=96&quality=75"
+         alt="Facebook" width="40" height="40">
+
+	<img src="https://networksites.livenationinternational.com/networksites/lnjmzund/instagram-black-45-2x.png?format=webp&width=96&quality=75"
+         alt="Instagram" width="40" height="40">
+
+	<img src="https://networksites.livenationinternational.com/networksites/ppeb3l5o/youtube-black-45-2x.png?format=webp&width=96&quality=75"
+         alt="YouTube" width="40" height="40">
+
+	<img src="https://networksites.livenationinternational.com/networksites/1p4b0yhv/x-black-45-2x.png?format=webp&width=96&quality=75"
+         alt="X" width="40" height="40">
+</div>
+      <p class="handle">@finishlinesmurf.run</p>
+<br>
+      <div class="business-hours">
+        <h3>🕒 Business Hours</h3>
+        <p>Monday - Friday<br>9:00 AM - 6:00 PM</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; ✨ 2026 FinishLine Smurf Fun Run. All Rights Reserved. ✨</p>
+  </div>
+</footer>
+
+
+</body>
+</html>
